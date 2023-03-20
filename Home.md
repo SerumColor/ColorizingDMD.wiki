@@ -18,3 +18,7 @@ Wiki is created using Markdown. A reference can be found here: [Markdown Cheatsh
 # Build Instructions
 
 [To Be Completed]
+
+# Getting Started
+
+Use the navigation on Github Wiki on the right hand side of the page, or click here to get to the [Getting Started Page](https://github.com/zesinger/ColorizingDMD/wiki/Getting-Started)
