@@ -265,7 +265,7 @@ The 2 buttons ![image](https://user-images.githubusercontent.com/6610039/2262327
 
 The upper button copies the 4 active colours to the other selected frames.
 
-The Lower button copies then entire palette (64 colours) to the other selected frames and it copies the 8 dynamic colour sets too (see just below).
+The Lower button copies then entire palette (64 colours) to the other selected frames and it copies the 8 dynamic colour sets too (see [Color Sets - Dynamic Masks Tool](#color-sets---dynamic-masks-tool) just below).
 
 ### Color Sets - Dynamic Masks Tool 
 
@@ -280,7 +280,7 @@ Using ![image](https://user-images.githubusercontent.com/6610039/226232844-62ad9
 
 Now let’s see all the things we draw on the frames:
 - We will draw the new colorized frame by left-clicking. If Shift is pressed while starting to draw, the drawing will be reset to the original frame.
-- We will draw the dynamic mask by right-clicking, so the current selected dynamic 4-colour set (see g.) will be used for this drawn area. If Shift is pressed while starting to draw, the drawn shape will be deleted from the dynamic mask.
+- We will draw the dynamic mask by right-clicking, so the current selected dynamic 4-colour set (see [Color Sets - Dynamic Masks Tool](#color-sets---dynamic-masks-tool)) will be used for this drawn area. If Shift is pressed while starting to draw, the drawn shape will be deleted from the dynamic mask.
 - We will draw the selection area for Copy/Paste by holding Ctrl when left-clicking (the area will be displayed in clear blue). If Shift is pressed while starting to draw, the drawn shape will be deleted from the copy mask.
 
 # Keys and Mouse
