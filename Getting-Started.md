@@ -7,7 +7,9 @@
 # Video Tutorials
 
 [Introduction to DMD colorization with SERUM](https://www.youtube.com/watch?v=PJWOm6L_Lhc)
+
 [1 - Create dump file & import it in ColorizingDMD](https://www.youtube.com/watch?v=FEp3y3GlFkg)
+
 [2 - EXTRA - Fixed and dynamic content + comparison masks](https://www.youtube.com/watch?v=kUIhbbca99w)
 [3 - Tools to draw masks & to colorize](https://www.youtube.com/watch?v=TZ_PHG7AgPY)
 [4 - filtering frames & shape mode](https://www.youtube.com/watch?v=wDLBGetwRxA)
