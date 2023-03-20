@@ -8,6 +8,8 @@ The code is Win32 plain C using OpenGL in immediate mode (deprecated, I know, bu
 
 The wiki is contributable by anyone. Uploading images to the wiki is as easy as dragging and dropping an image onto the web page in the appropriate mark down location when you are in page editing mode.
 
+Wiki is created using Markdown. A reference can be found here: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 # Build Instructions
 
 [To Be Completed]
