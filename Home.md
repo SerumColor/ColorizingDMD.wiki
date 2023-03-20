@@ -4,9 +4,11 @@ ColorizingDMD is a software to colorize VPinMAME DMD using the Serum colorizatio
 
 The code is Win32 plain C using OpenGL in immediate mode (deprecated, I know, but it eases the coding and is fast enough, I get more than 200FPS on my old i5 4570/GTX960 laptop and more than 700FPS on my Ryzen 5 5600X/RTX3060ti desktop).
 
+![Screenshot1](https://user-images.githubusercontent.com/6610039/226222259-a0598612-aaa0-4ba2-8cdd-4b32e988ea5d.png)
+
 # Wiki Contributions
 
-[Explain image upload procedure]
+The wiki is contributable by anyone. Uploading images to the wiki is as easy as dragging and dropping an image onto the web page in the appropriate mark down location when you are in page editing mode.
 
 # Build Instructions
 
