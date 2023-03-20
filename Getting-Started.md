@@ -99,7 +99,8 @@ Now this “Comparison Mode” of ColorizingDMD is specifically aimed at drawing
 
 ![image](https://user-images.githubusercontent.com/6610039/226231278-2615fa2f-65c8-4147-ab0d-aee9810c3d49.png)
 
-1. The dropdown list ![image](https://user-images.githubusercontent.com/6610039/226231301-f6cfd77b-f4c3-4923-8211-a7b7863ad730.png) let us select which comparison mask the currently displayed frame (and all the other selected frames at the same time) will be using. If the frame has no dynamic content like:
+### Mask Drop Down List
+- The dropdown list ![image](https://user-images.githubusercontent.com/6610039/226231301-f6cfd77b-f4c3-4923-8211-a7b7863ad730.png) let us select which comparison mask the currently displayed frame (and all the other selected frames at the same time) will be using. If the frame has no dynamic content like:
 
 ![image](https://user-images.githubusercontent.com/6610039/226231327-70012df9-f490-4f48-bd74-42c44d4465dd.png)
 
@@ -117,11 +118,12 @@ Even if they are different, there is dynamic content (the numbers “97”, “1
 
 OK, now let’s draw our mask:
 
-2. ![image](https://user-images.githubusercontent.com/6610039/226231472-567dc36a-c361-460c-b20c-2d69b0f05eed.png)
+### Point Tool / Rectangle Tool / Magic Wand Tool
+![image](https://user-images.githubusercontent.com/6610039/226231472-567dc36a-c361-460c-b20c-2d69b0f05eed.png)
 
-   These 3 buttons let you select the drawing tool used, the one currently selected is underlined with a red line.
+These 3 buttons let you select the drawing tool used, the one currently selected is underlined with a red line.
 
-   The “Point tool” adds pixels to the mask, you press the left button of the mouse and move the mouse, it draws pixel IN EVERY SELECTED FRAME all along the path of the mouse until the button is released.
+The “Point tool” adds pixels to the mask, you press the left button of the mouse and move the mouse, it draws pixel IN EVERY SELECTED FRAME all along the path of the mouse until the button is released.
 
 The “Rectangle tool” adds a filled rectangle to the mask IN EVERY SELECTED FRAME, you select one corner at left button press time and select the opposite corner at release time. You may cancel the action before releasing pressing the “Esc” key. Anyway, the “Undo” button will work after releasing the button.
 
@@ -129,15 +131,17 @@ The “Magic Wand tool” adds a continuous area of the same colour to the mask 
 
 If, while pressing the mouse button, you press the Shift key, the drawings you are doing will be deleted from the mask and not added.
 
-Eventually, for the frame used as an example in the beginning of the part 2., you may mask the dynamic content like this:
+### Masking Content
 
 ![image](https://user-images.githubusercontent.com/6610039/226231557-b1446723-aa0d-43e8-83a9-bc40e6c91b87.png)
 
 If the word “PLAYER” would be the same (color, shape and position) only for this frame, you may even select “BALL” and “CREDITS” in the mask to reduce calculations a little bit more, it would be enough for the comparison process. But that’s really unnecessary, it was just for the example.
 
-3. The button ![image](https://user-images.githubusercontent.com/6610039/226231599-61ecb1d4-0708-4a11-8441-0905af9ec493.png) let’s you invert the comparison mask: every part of the frame selected will be unselected and vice versa.
+### Invert Comparison Mask
+The button ![image](https://user-images.githubusercontent.com/6610039/226231599-61ecb1d4-0708-4a11-8441-0905af9ec493.png) let’s you invert the comparison mask: every part of the frame selected will be unselected and vice versa.
 
-4. The ![image](https://user-images.githubusercontent.com/6610039/226231643-d085e709-0af0-4070-b907-d6460c6e2078.png) box is useful for a specific type of frames. Watch this one:
+### Shape Mode
+The ![image](https://user-images.githubusercontent.com/6610039/226231643-d085e709-0af0-4070-b907-d6460c6e2078.png) box is useful for a specific type of frames. Watch this one:
 
 ![image](https://user-images.githubusercontent.com/6610039/226231661-f1a7aec3-d6b5-4f48-b6ca-4164ce6d6216.png)
 
@@ -159,7 +163,8 @@ Another example, for this frame:
 
 where the “PLEASE WAIT” pixel colours seem to be randomly chosen too, you can use no mask with only “Shape mode” checked to make the frame comparison.
 
-5. Let’s end this mode with ![image](https://user-images.githubusercontent.com/6610039/226231859-a49c5386-9b2f-4256-a656-7b36f0329d83.png). This is a simple tool helping to discard unnecessary frames. When you load or add a TXT file to the project, there is a raw data comparison made with the frames to discard duplicates and reduce the number of frames to work on (it may take a few seconds). But later, there is this little tool that check in real time if the current frame (with its optional mask and/or the “shape mode” on or off) matches with other frames.
+### Same Frame Tool
+Let’s end this mode with ![image](https://user-images.githubusercontent.com/6610039/226231859-a49c5386-9b2f-4256-a656-7b36f0329d83.png). This is a simple tool helping to discard unnecessary frames. When you load or add a TXT file to the project, there is a raw data comparison made with the frames to discard duplicates and reduce the number of frames to work on (it may take a few seconds). But later, there is this little tool that check in real time if the current frame (with its optional mask and/or the “shape mode” on or off) matches with other frames.
 
 If I set the “Shape mode” on for the last showed frame with no mask:
 
@@ -172,12 +177,16 @@ in my files, I have 369 identical frames ![image](https://user-images.githubuser
 the lower line of the slider reflects the detected same frames with green parts. The number of these frames is written in green too, so you can check if all these frames are unnecessary (and adjust the mask accordingly). Eventually, you may click on ![image](https://user-images.githubusercontent.com/6610039/226231956-3c3db303-e9f0-45d2-9817-8ec41a2695b2.png) to delete the unneeded similar frames.
 
 ## Colorization Mode
+
 ![image](https://user-images.githubusercontent.com/6610039/226232172-60db5a38-2144-423a-9220-34e2210ad1a6.png)
 
 Once our frame is recognized, it’s time to display it colorized. ColorizeDMD can be use in “Colorization mode” to draw the colorized frame.
 
-1. Left ![image](https://user-images.githubusercontent.com/6610039/226232231-97f18ab2-21c2-4e7e-a865-00bf3c8985d1.png)
+### Colorizing a frame
+
+Left ![image](https://user-images.githubusercontent.com/6610039/226232231-97f18ab2-21c2-4e7e-a865-00bf3c8985d1.png)
 (the case of a 4-colour rom is shown, for 16-colour roms, 16 colours will be shown here): These are the current editing colours; you can change them among the 64 colours available by left-clicking on them. It will then display the 64-colour grid:
+
 ![image](https://user-images.githubusercontent.com/6610039/226232254-02882e6e-ddaa-45ce-bb02-5ae87d72acc9.png)
 
 The colours with a diagonal line are not used in the current frame, so they are free to use without changing the already colorized part.
@@ -203,7 +212,9 @@ If you hold Ctrl while clicking a range of consecutive colours, it will select t
 
 If you hold Alt while clicking one colour in the palette, the next colour you will click will be exchanged with the first in the palette. It is just aimed at organising the colour in the palette.
 
-2. ![image](https://user-images.githubusercontent.com/6610039/226232450-2a73ab70-b964-4118-94e2-64d9d7793923.png) lets you save the 4-or-16-colour sets that works well for your colorization (you’ll see in the c. why 4 colours sets are useful). By clicking on it, you bring this menu:
+### Color Sets
+
+![image](https://user-images.githubusercontent.com/6610039/226232450-2a73ab70-b964-4118-94e2-64d9d7793923.png) lets you save the 4-or-16-colour sets that works well for your colorization (you’ll see in the c. why 4 colours sets are useful). By clicking on it, you bring this menu:
 
 ![image](https://user-images.githubusercontent.com/6610039/226232469-a8174810-12fa-4c4c-9e47-9babedc6e377.png)
 
@@ -211,7 +222,9 @@ where you can click on “Set” to save your current 4-or-16-colour set to reus
 
 To reuse the set later, just click on the 4 colors in the list. You can save up to 64 sets.
 
-3. ![image](https://user-images.githubusercontent.com/6610039/226232490-7c694f8a-8d2c-4bda-933a-68418df7b360.png) lets you switch between “monochrome” where you draw using the last left-clicked color among the 4 or 16 displayed (the one underlined in red), “Color set replace” where you draw by transforming the corresponding original 4-or-16-colour frame contained in the TXT file by the 4 or 16 selected and “Gradient” where you use the colors you selected with Ctrl while clicking in the palette to fill the Copy mask as a gradient in any direction you like.
+### Monochrome / Color Set / Gradient Drawing Modes
+
+![image](https://user-images.githubusercontent.com/6610039/226232490-7c694f8a-8d2c-4bda-933a-68418df7b360.png) lets you switch between “monochrome” where you draw using the last left-clicked color among the 4 or 16 displayed (the one underlined in red), “Color set replace” where you draw by transforming the corresponding original 4-or-16-colour frame contained in the TXT file by the 4 or 16 selected and “Gradient” where you use the colors you selected with Ctrl while clicking in the palette to fill the Copy mask as a gradient in any direction you like.
 
 For example, with this set ![image](https://user-images.githubusercontent.com/6610039/226232561-f1029e0d-7bfa-4d24-9959-173905a38693.png), if I draw a rectangle in “Color set replace” mode on this frame:
 
@@ -223,9 +236,13 @@ I get this:
 
 While in “Gradient draw”, you can’t select any other drawing tool than the line (see e.) as the drawn line will be used to determine the direction of the gradient. In this mode, the tool will fill the mask drawn for copy (see h.) with the gradient in the direction of the line. So, you must have drawn a copy mask (using Ctrl while drawing on the main frame) to see anything.
 
-4. The pipette ![image](https://user-images.githubusercontent.com/6610039/226232660-82a1e5c2-169d-4c04-ae50-628f19c2296e.png) lets you replace the red-underlined colour (the one selected) by any that you click on the frame. When you click on it, the mouse cursor becomes pipette shaped and no other action can be performed before the picking is done. Anyway, you can cancel the picking by clicking again on the pipette button or by pressing the “Esc” key.
+### Color Pipette
 
-5. ![image](https://user-images.githubusercontent.com/6610039/226232669-39f728e4-1c5d-41de-95ca-937a35ab0444.png) These controls will determine how you draw on the frame.
+The pipette ![image](https://user-images.githubusercontent.com/6610039/226232660-82a1e5c2-169d-4c04-ae50-628f19c2296e.png) lets you replace the red-underlined color (the one selected) by any that you click on the frame. When you click on it, the mouse cursor becomes pipette shaped and no other action can be performed before the picking is done. Anyway, you can cancel the picking by clicking again on the pipette button or by pressing the “Esc” key.
+
+### Point / Line / Rectange / Circle / Magic Wand Tools
+
+![image](https://user-images.githubusercontent.com/6610039/226232669-39f728e4-1c5d-41de-95ca-937a35ab0444.png) These controls will determine how you draw on the frame.
 
 The “Point tool” adds pixels, you press the left button of the mouse and move the mouse, it draws pixel IN EVERY SELECTED FRAME all along the path of the mouse until the button is released.
 
@@ -241,20 +258,26 @@ The ”Filled” box lets you draw filled rectangle or circle.
 
 If, while pressing the mouse button, you press the Shift key, the drawings you are doing will be deleted from the mask and not added.
 
-6. The 2 buttons ![image](https://user-images.githubusercontent.com/6610039/226232755-1587dcaa-1c71-4343-b75b-cbaf9768387f.png) copy colour palette of the current displayed frame to all the other selected frames. As you draw on all the selected frames at the same time, if the colour RGB components are different, the result will be different, so these buttons will save your time copying colours.
+### Copy Color Palette Tool
+
+The 2 buttons ![image](https://user-images.githubusercontent.com/6610039/226232755-1587dcaa-1c71-4343-b75b-cbaf9768387f.png) copy colour palette of the current displayed frame to all the other selected frames. As you draw on all the selected frames at the same time, if the colour RGB components are different, the result will be different, so these buttons will save your time copying colours.
 
 The upper button copies the 4 active colours to the other selected frames.
 
 The Lower button copies then entire palette (64 colours) to the other selected frames and it copies the 8 dynamic colour sets too (see just below).
 
-7. ![image](https://user-images.githubusercontent.com/6610039/226232777-48ff1d07-790f-4d41-a561-7ce8a3a3d79a.png) These 4-or-16-colour sets are used to colorize dynamic masks. There are 8 4-or-16-colour sets per frame. As we seen, before, the dynamic content can’t be previously drawn as there are billions of combinations between score values, ball number, etc… So, the software will calculate the colorization at runtime replacing the dynamic part generated in 4 or 16 colours by the 4 or 16 chosen here. Once again, to change a colour, left-click on it and choose another one in the 64-colour grid. By clicking on the up/down colour, you change between the 8 sets available for each frame. The number of the sets is shown on the left box.
+### Color Sets - Dynamic Masks Tool 
+
+![image](https://user-images.githubusercontent.com/6610039/226232777-48ff1d07-790f-4d41-a561-7ce8a3a3d79a.png) These 4-or-16-colour sets are used to colorize dynamic masks. There are 8 4-or-16-colour sets per frame. As we seen, before, the dynamic content can’t be previously drawn as there are billions of combinations between score values, ball number, etc… So, the software will calculate the colorization at runtime replacing the dynamic part generated in 4 or 16 colours by the 4 or 16 chosen here. Once again, to change a colour, left-click on it and choose another one in the 64-colour grid. By clicking on the up/down colour, you change between the 8 sets available for each frame. The number of the sets is shown on the left box.
 The upper button copies the 4-or-16-colour set used for colorization to the active 4-colour set used for dynamic content.
 
-8. ![image](https://user-images.githubusercontent.com/6610039/226232813-23b2e3fb-6f4d-4e88-9520-679a50d7b6ac.png) Finally, we can copy part of the current frame to other frames. When you have selected the shape, you want to copy with Ctrl key pressed (see below), click on the “Copy” button. Select in the frame strip the different frames you want to copy to, then click on “Paste” and position the selected shape in the destination frame/s using the mouse and left clicking.
+### Copy Frame Tool
+
+![image](https://user-images.githubusercontent.com/6610039/226232813-23b2e3fb-6f4d-4e88-9520-679a50d7b6ac.png) Finally, we can copy part of the current frame to other frames. When you have selected the shape, you want to copy with Ctrl key pressed (see below), click on the “Copy” button. Select in the frame strip the different frames you want to copy to, then click on “Paste” and position the selected shape in the destination frame/s using the mouse and left clicking.
 
 Using ![image](https://user-images.githubusercontent.com/6610039/226232844-62ad96e4-22d0-4f27-8249-8576be44f8ed.png) you will invert the copy selection, what is selected will be unselected and vice versa.
 
-9. Now let’s see all the things we draw on the frames:
+Now let’s see all the things we draw on the frames:
 - We will draw the new colorized frame by left-clicking. If Shift is pressed while starting to draw, the drawing will be reset to the original frame.
 - We will draw the dynamic mask by right-clicking, so the current selected dynamic 4-colour set (see g.) will be used for this drawn area. If Shift is pressed while starting to draw, the drawn shape will be deleted from the dynamic mask.
 - We will draw the selection area for Copy/Paste by holding Ctrl when left-clicking (the area will be displayed in clear blue). If Shift is pressed while starting to draw, the drawn shape will be deleted from the copy mask.
