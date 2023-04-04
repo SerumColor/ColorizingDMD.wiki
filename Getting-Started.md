@@ -353,7 +353,8 @@ In the frame strip:
 - [8 - let's colorize a dynamic frame!](https://www.youtube.com/watch?v=ycpR8W81wtI)
 - [9 - Advanced - Sprite detection](https://www.youtube.com/watch?v=6Kv8P4iwU0U)
 - [10 - Advanced - Multi frame colorization & advanced copy/paste](https://www.youtube.com/watch?v=IGc_IOfT36M)
-- [11 - Advanced - SortingCDump](https://www.youtube.com/watch?v=eC-v2WyXsGE&t=199s)
+- [11 - Advanced - SortingCDump](https://www.youtube.com/watch?v=eC-v2WyXsGE)
+- [12 - Importing images & video](https://www.youtube.com/watch?v=0pmJ3qi7L2o)
 
 # External Resources
 
